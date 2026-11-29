@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T01:50:40.351Z",
+  "updatedAt": "2026-11-29T11:27:27.535Z",
   "region": "powiat białostocki",
   "powiatId": "2002",
   "total": 100,
@@ -423,8 +423,8 @@
       "url": "https://oferty.praca.gov.pl/portal/lista-ofert/szczegoly-oferty/f1735f42012280e747fe90200b76ef2f"
     },
     {
-      "numerOferty": "1512@StPr/26/0774",
-      "numerStpr": "StPr/26/0774",
+      "numerOferty": "67b5683fc7faed5991e3d3d4799f38ab",
+      "numerStpr": "Brak danych",
       "dodanePrzezPupBialystok": false,
       "urzadZglaszajacy": "Powiatowy Urząd Pracy w Lidzbarku Warmińskim",
       "lokalizacja": "Cała Polska",
@@ -432,10 +432,10 @@
       "pracodawca": "FIRMA TRANSPORTOWO-HANDLOWA ŁUKASZ BALIŃSKI",
       "rodzajUmowy": "Umowa o pracę na czas określony",
       "numerTelefonu": "663 949 448",
-      "wynagrodzenie": "od 7 000 PLN",
+      "wynagrodzenie": "od 7 000 PLN - praca od poniedziałku do piątku",
       "wymiarEtatu": "1 etat",
-      "zmianowosc": "inna",
-      "zawod": "kierowca samochodu ciężarowego",
+      "zmianowosc": "Brak danych",
+      "zawod": "Kierowca samochodu ciężarowego",
       "wyksztalcenie": "podstawowe",
       "dataPublikacji": "25.11.2026",
       "dataWaznosci": "14.12.2026",
