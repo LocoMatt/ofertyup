@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T15:09:39.674Z",
+  "updatedAt": "2026-12-05T23:48:00.265Z",
   "region": "powiat białostocki",
   "powiatId": "2002",
   "total": 100,
@@ -442,8 +442,8 @@
       "url": "https://oferty.praca.gov.pl/portal/lista-ofert/szczegoly-oferty/9f9955f3a1ac47f4ca6152b74e08268f"
     },
     {
-      "numerOferty": "11ac5f583d16209c4630d07e0e626edf",
-      "numerStpr": "Brak danych",
+      "numerOferty": "1354@StPr/26/0469",
+      "numerStpr": "StPr/26/0469",
       "dodanePrzezPupBialystok": false,
       "urzadZglaszajacy": "Powiatowy Urząd Pracy w Działdowie",
       "lokalizacja": "Cała Polska",
@@ -453,8 +453,8 @@
       "numerTelefonu": "798 363 716",
       "wynagrodzenie": "od 10 000 PLN",
       "wymiarEtatu": "1 etat",
-      "zmianowosc": "Brak danych",
-      "zawod": "Elektryk*",
+      "zmianowosc": "jedna zmiana",
+      "zawod": "elektryk*",
       "wyksztalcenie": "brak lub niepełne podstawowe",
       "dataPublikacji": "01.12.2026",
       "dataWaznosci": "01.03.2027",
