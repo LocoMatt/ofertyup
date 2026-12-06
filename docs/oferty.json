@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T23:48:00.265Z",
+  "updatedAt": "2026-12-06T05:38:56.247Z",
   "region": "powiat białostocki",
   "powiatId": "2002",
   "total": 100,
@@ -385,8 +385,8 @@
       "url": "https://oferty.praca.gov.pl/portal/lista-ofert/szczegoly-oferty/9807c6bc502e40aa6dc2ed01d4e21871"
     },
     {
-      "numerOferty": "31fd7931da20eaf4599a5160be3e0e35",
-      "numerStpr": "Brak danych",
+      "numerOferty": "1354@StPr/26/0467",
+      "numerStpr": "StPr/26/0467",
       "dodanePrzezPupBialystok": false,
       "urzadZglaszajacy": "Powiatowy Urząd Pracy w Działdowie",
       "lokalizacja": "Cała Polska",
@@ -396,8 +396,8 @@
       "numerTelefonu": "Brak danych",
       "wynagrodzenie": "od 10 000 PLN",
       "wymiarEtatu": "1 etat",
-      "zmianowosc": "Brak danych",
-      "zawod": "Elektromonter instalacji elektrycznych",
+      "zmianowosc": "jedna zmiana",
+      "zawod": "elektromonter instalacji elektrycznych",
       "wyksztalcenie": "brak lub niepełne podstawowe",
       "dataPublikacji": "01.12.2026",
       "dataWaznosci": "01.03.2027",
@@ -423,8 +423,8 @@
       "url": "https://oferty.praca.gov.pl/portal/lista-ofert/szczegoly-oferty/918f6160b7a2751c5b8bd8519dfb7a3b"
     },
     {
-      "numerOferty": "9f9955f3a1ac47f4ca6152b74e08268f",
-      "numerStpr": "Brak danych",
+      "numerOferty": "1354@StPr/26/0468",
+      "numerStpr": "StPr/26/0468",
       "dodanePrzezPupBialystok": false,
       "urzadZglaszajacy": "Powiatowy Urząd Pracy w Działdowie",
       "lokalizacja": "Cała Polska",
@@ -434,8 +434,8 @@
       "numerTelefonu": "798 363 716",
       "wynagrodzenie": "od 10 000 PLN",
       "wymiarEtatu": "1 etat",
-      "zmianowosc": "Brak danych",
-      "zawod": "Mechanik maszyn i urządzeń przemysłowych",
+      "zmianowosc": "jedna zmiana",
+      "zawod": "mechanik maszyn i urządzeń przemysłowych",
       "wyksztalcenie": "brak lub niepełne podstawowe",
       "dataPublikacji": "01.12.2026",
       "dataWaznosci": "01.03.2027",
