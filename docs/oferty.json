@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T23:53:03.951Z",
+  "updatedAt": "2026-12-07T05:59:33.460Z",
   "region": "powiat białostocki",
   "powiatId": "2002",
   "total": 100,
@@ -385,8 +385,8 @@
       "url": "https://oferty.praca.gov.pl/portal/lista-ofert/szczegoly-oferty/9807c6bc502e40aa6dc2ed01d4e21871"
     },
     {
-      "numerOferty": "31fd7931da20eaf4599a5160be3e0e35",
-      "numerStpr": "Brak danych",
+      "numerOferty": "1354@StPr/26/0467",
+      "numerStpr": "StPr/26/0467",
       "dodanePrzezPupBialystok": false,
       "urzadZglaszajacy": "Powiatowy Urząd Pracy w Działdowie",
       "lokalizacja": "Cała Polska",
@@ -396,8 +396,8 @@
       "numerTelefonu": "Brak danych",
       "wynagrodzenie": "od 10 000 PLN",
       "wymiarEtatu": "1 etat",
-      "zmianowosc": "Brak danych",
-      "zawod": "Elektromonter instalacji elektrycznych",
+      "zmianowosc": "jedna zmiana",
+      "zawod": "elektromonter instalacji elektrycznych",
       "wyksztalcenie": "brak lub niepełne podstawowe",
       "dataPublikacji": "01.12.2026",
       "dataWaznosci": "01.03.2027",
