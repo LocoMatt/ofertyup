@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T18:56:32.890Z",
+  "updatedAt": "2026-12-08T06:59:54.623Z",
   "region": "powiat białostocki",
   "powiatId": "2002",
   "total": 100,
@@ -461,8 +461,8 @@
       "url": "https://oferty.praca.gov.pl/portal/lista-ofert/szczegoly-oferty/755544dc04e350d8becf8101bbb2f5b2"
     },
     {
-      "numerOferty": "e3432199fce61289e6ab4ccf4e7f808d",
-      "numerStpr": "Brak danych",
+      "numerOferty": "1642@StPr/26/1082",
+      "numerStpr": "StPr/26/1082",
       "dodanePrzezPupBialystok": false,
       "urzadZglaszajacy": "Powiatowy Urząd Pracy w Świętochłowicach",
       "lokalizacja": "Cała Polska",
@@ -470,10 +470,10 @@
       "pracodawca": "OSKI SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ",
       "rodzajUmowy": "Umowa o pracę na okres próbny",
       "numerTelefonu": "881-499-696",
-      "wynagrodzenie": "od 4 806 PLN wynagrodzenie zależne od posiadanych umiejętności, kwalifikacji, doświadczenia i zaangażowania do pracy, praca na terenie Ka...",
+      "wynagrodzenie": "od 4 806 PLN",
       "wymiarEtatu": "1 etat",
-      "zmianowosc": "Brak danych",
-      "zawod": "Monter zabudowy i robót wykończeniowych w budownictwie* (wymagany staż - lata: 1)",
+      "zmianowosc": "jedna zmiana",
+      "zawod": "monter zabudowy i robót wykończeniowych w budownictwie*",
       "wyksztalcenie": "podstawowe",
       "dataPublikacji": "03.12.2026",
       "dataWaznosci": "03.01.2027",
