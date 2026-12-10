@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-10T02:19:29.729Z",
+  "updatedAt": "2026-12-10T17:42:58.452Z",
   "region": "powiat białostocki",
   "powiatId": "2002",
-  "total": 29,
+  "total": 28,
   "offers": [
     {
       "numerOferty": "1863@StPr/26/2297",
@@ -303,7 +303,7 @@
       "wymiarEtatu": "1 etat",
       "zmianowosc": "jedna zmiana",
       "zawod": "pozostali specjaliści do spraw rynku nieruchomości",
-      "wyksztalcenie": "średnie zawodowe",
+      "wyksztalcenie": "wyższe (w tym licencjat)",
       "dataPublikacji": "24.11.2026",
       "dataWaznosci": "23.12.2026",
       "url": "https://oferty.praca.gov.pl/portal/lista-ofert/szczegoly-oferty/0e740519b91b20cf50248e3df2fca8e3"
@@ -461,42 +461,23 @@
       "url": "https://oferty.praca.gov.pl/portal/lista-ofert/szczegoly-oferty/fcf40f1cda0ed61b8487ec8f275b97ba"
     },
     {
-      "numerOferty": "1863@StPr/26/2194",
-      "numerStpr": "StPr/26/2194",
+      "numerOferty": "7da0cfe12676660dc95595f19798aec6",
+      "numerStpr": "Brak danych",
       "dodanePrzezPupBialystok": true,
       "urzadZglaszajacy": "Powiatowy Urząd Pracy w Białymstoku",
-      "lokalizacja": "ul. SZKOLNA 5, 17-100 Bielsk Podlaski, powiat: bielski, woj: podlaskie",
+      "lokalizacja": "Wasilków, podlaskie",
       "stanowisko": "Szwaczka maszynowa (K/M)",
       "pracodawca": "IZOLINE SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ",
       "rodzajUmowy": "Umowa zlecenie / Umowa o świadczenie usług",
       "numerTelefonu": "509967531",
       "wynagrodzenie": "od 4 950 PLN",
       "wymiarEtatu": "nie dotyczy",
-      "zmianowosc": "jedna zmiana",
-      "zawod": "szwaczka maszynowa",
+      "zmianowosc": "Brak danych",
+      "zawod": "Szwaczka maszynowa",
       "wyksztalcenie": "brak lub niepełne podstawowe",
       "dataPublikacji": "10.11.2026",
       "dataWaznosci": "10.12.2026",
       "url": "https://oferty.praca.gov.pl/portal/lista-ofert/szczegoly-oferty/7da0cfe12676660dc95595f19798aec6"
-    },
-    {
-      "numerOferty": "b06137a575c3e1bcea1bccb90d096a22",
-      "numerStpr": "Brak danych",
-      "dodanePrzezPupBialystok": true,
-      "urzadZglaszajacy": "Powiatowy Urząd Pracy w Białymstoku",
-      "lokalizacja": "Ignatki-Osiedle, podlaskie",
-      "stanowisko": "Asystent/-ka Procesu Inwestycyjnego w firmie budowlanej",
-      "pracodawca": "MULTI-CONSTRUCTION PLUS SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ",
-      "rodzajUmowy": "Umowa o pracę na okres próbny",
-      "numerTelefonu": "533-074-500",
-      "wynagrodzenie": "od 5 500 PLN",
-      "wymiarEtatu": "1 etat",
-      "zmianowosc": "Brak danych",
-      "zawod": "Kosztorysant budowlany",
-      "wyksztalcenie": "średnie ogólnokształcące",
-      "dataPublikacji": "09.11.2026",
-      "dataWaznosci": "10.12.2026",
-      "url": "https://oferty.praca.gov.pl/portal/lista-ofert/szczegoly-oferty/b06137a575c3e1bcea1bccb90d096a22"
     },
     {
       "numerOferty": "c45b3c84e7b7dc61a17b125eea26888a",
