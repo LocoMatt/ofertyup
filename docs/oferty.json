@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-11T08:51:38.162Z",
+  "updatedAt": "2026-12-12T02:07:34.083Z",
   "region": "powiat białostocki",
   "powiatId": "2002",
-  "total": 27,
+  "total": 26,
   "offers": [
     {
       "numerOferty": "1863@StPr/26/2307",
@@ -345,25 +345,6 @@
       "dataPublikacji": "18.11.2026",
       "dataWaznosci": "18.12.2026",
       "url": "https://oferty.praca.gov.pl/portal/lista-ofert/szczegoly-oferty/ac257e13e1427943694ca31db6a93f9d"
-    },
-    {
-      "numerOferty": "1863@StPr/26/2212",
-      "numerStpr": "StPr/26/2212",
-      "dodanePrzezPupBialystok": true,
-      "urzadZglaszajacy": "Powiatowy Urząd Pracy w Białymstoku",
-      "lokalizacja": "ul. Szosa Knyszyńska 25, 15-694 Fasty, powiat: białostocki, woj: podlaskie",
-      "stanowisko": "Specjalista/-ka ds. handlu",
-      "pracodawca": "\"FADBET\" Spółka Akcyjna",
-      "rodzajUmowy": "Umowa o pracę na okres próbny",
-      "numerTelefonu": "Brak danych",
-      "wynagrodzenie": "od 5 000 do 6 000 PLN",
-      "wymiarEtatu": "1 etat",
-      "zmianowosc": "jedna zmiana",
-      "zawod": "specjalista do spraw sprzedaży",
-      "wyksztalcenie": "wyższe (w tym licencjat)",
-      "dataPublikacji": "16.11.2026",
-      "dataWaznosci": "16.12.2026",
-      "url": "https://oferty.praca.gov.pl/portal/lista-ofert/szczegoly-oferty/c6f7599552c3dd84d89171d3d04e839c"
     },
     {
       "numerOferty": "1863@StPr/26/2211",
