@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-17T09:13:38.947Z",
+  "updatedAt": "2026-12-17T17:37:11.579Z",
   "region": "powiat białostocki",
   "powiatId": "2002",
-  "total": 23,
+  "total": 20,
   "offers": [
     {
       "numerOferty": "1863@StPr/26/2315",
@@ -41,44 +41,6 @@
       "dataPublikacji": "11.12.2026",
       "dataWaznosci": "11.01.2027",
       "url": "https://oferty.praca.gov.pl/portal/lista-ofert/szczegoly-oferty/7f74a36b8b830da032abb3b2912200e4"
-    },
-    {
-      "numerOferty": "1863@StPr/26/2297",
-      "numerStpr": "StPr/26/2297",
-      "dodanePrzezPupBialystok": true,
-      "urzadZglaszajacy": "Powiatowy Urząd Pracy w Białymstoku",
-      "lokalizacja": "ul. Jaśminowa 19, 16-061 Juchnowiec Kościelny, powiat: białostocki, woj: podlaskie",
-      "stanowisko": "Konserwator (k/m)",
-      "pracodawca": "Urząd Gminy Juchnowiec Kościelny",
-      "rodzajUmowy": "Umowa o pracę na czas określony",
-      "numerTelefonu": "85 68 69 205",
-      "wynagrodzenie": "od 4 806 do 4 950 PLN",
-      "wymiarEtatu": "1 etat",
-      "zmianowosc": "jedna zmiana",
-      "zawod": "konserwator budynków i stanu technicznego pomieszczeń",
-      "wyksztalcenie": "zasadnicze zawodowe",
-      "dataPublikacji": "08.12.2026",
-      "dataWaznosci": "08.01.2027",
-      "url": "https://oferty.praca.gov.pl/portal/lista-ofert/szczegoly-oferty/0213c1191764f6f0d78b43073fa7fd24"
-    },
-    {
-      "numerOferty": "1863@StPr/26/2298",
-      "numerStpr": "StPr/26/2298",
-      "dodanePrzezPupBialystok": true,
-      "urzadZglaszajacy": "Powiatowy Urząd Pracy w Białymstoku",
-      "lokalizacja": "16-061 Juchnowiec Kościelny, powiat: białostocki, woj: podlaskie",
-      "stanowisko": "Kierowca samochodu ciężarowego powyżej 3,5 tony (K/M)",
-      "pracodawca": "Urząd Gminy Juchnowiec Kościelny",
-      "rodzajUmowy": "Umowa o pracę na czas określony",
-      "numerTelefonu": "85 686-92-05",
-      "wynagrodzenie": "od 4 806 do 5 200 PLN",
-      "wymiarEtatu": "1 etat",
-      "zmianowosc": "jedna zmiana",
-      "zawod": "kierowca samochodu ciężarowego",
-      "wyksztalcenie": "zasadnicze zawodowe",
-      "dataPublikacji": "08.12.2026",
-      "dataWaznosci": "08.01.2027",
-      "url": "https://oferty.praca.gov.pl/portal/lista-ofert/szczegoly-oferty/b0ef21e0405d47060de76e4c199f3d87"
     },
     {
       "numerOferty": "1863@StPr/26/2296",
@@ -269,25 +231,6 @@
       "dataPublikacji": "26.11.2026",
       "dataWaznosci": "26.12.2026",
       "url": "https://oferty.praca.gov.pl/portal/lista-ofert/szczegoly-oferty/9582efdafb604dc43eb7e32ecac05884"
-    },
-    {
-      "numerOferty": "1863@StPr/26/2250",
-      "numerStpr": "StPr/26/2250",
-      "dodanePrzezPupBialystok": true,
-      "urzadZglaszajacy": "Powiatowy Urząd Pracy w Białymstoku",
-      "lokalizacja": "ul. Pogodna 5A, 15-521 Zaścianki, powiat: białostocki, woj: podlaskie",
-      "stanowisko": "Pomoc kuchenna (K/M)",
-      "pracodawca": "\"TOMA\" Zakład Produkcyjno Usługowy Maria Tomaszuk",
-      "rodzajUmowy": "Umowa o pracę na okres próbny",
-      "numerTelefonu": "512-805-551",
-      "wynagrodzenie": "od 4 806 PLN",
-      "wymiarEtatu": "1 etat",
-      "zmianowosc": "jedna zmiana",
-      "zawod": "pomoc kuchenna",
-      "wyksztalcenie": "brak lub niepełne podstawowe",
-      "dataPublikacji": "24.11.2026",
-      "dataWaznosci": "24.12.2026",
-      "url": "https://oferty.praca.gov.pl/portal/lista-ofert/szczegoly-oferty/fe8f27a4a97f06d678014068818b99cf"
     },
     {
       "numerOferty": "1863@StPr/26/2251",
