@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-18T21:33:42.598Z",
+  "updatedAt": "2026-12-19T03:44:32.196Z",
   "region": "powiat białostocki",
   "powiatId": "2002",
-  "total": 20,
+  "total": 19,
   "offers": [
     {
       "numerOferty": "1863@StPr/26/2315",
@@ -269,25 +269,6 @@
       "dataPublikacji": "24.11.2026",
       "dataWaznosci": "23.12.2026",
       "url": "https://oferty.praca.gov.pl/portal/lista-ofert/szczegoly-oferty/0e740519b91b20cf50248e3df2fca8e3"
-    },
-    {
-      "numerOferty": "1863@StPr/26/2228",
-      "numerStpr": "StPr/26/2228",
-      "dodanePrzezPupBialystok": true,
-      "urzadZglaszajacy": "Powiatowy Urząd Pracy w Białymstoku",
-      "lokalizacja": "18-106 Barszczówka 37, powiat: białostocki, woj: podlaskie",
-      "stanowisko": "operator wytłaczarki K/M",
-      "pracodawca": "HERMES RECYCLING SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ",
-      "rodzajUmowy": "Umowa o pracę na okres próbny",
-      "numerTelefonu": "85 6643885",
-      "wynagrodzenie": "od 5 500 PLN",
-      "wymiarEtatu": "1 etat",
-      "zmianowosc": "trzy zmiany",
-      "zawod": "operator maszyn i urządzeń do przetwórstwa tworzyw sztucznych*",
-      "wyksztalcenie": "brak lub niepełne podstawowe",
-      "dataPublikacji": "18.11.2026",
-      "dataWaznosci": "18.12.2026",
-      "url": "https://oferty.praca.gov.pl/portal/lista-ofert/szczegoly-oferty/ac257e13e1427943694ca31db6a93f9d"
     },
     {
       "numerOferty": "1863@StPr/26/2211",
