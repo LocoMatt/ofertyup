@@ -1,9 +1,28 @@
 {
-  "updatedAt": "2026-12-21T14:07:54.283Z",
+  "updatedAt": "2026-12-21T22:22:01.498Z",
   "region": "powiat białostocki",
   "powiatId": "2002",
-  "total": 19,
+  "total": 20,
   "offers": [
+    {
+      "numerOferty": "1863@StPr/26/2341",
+      "numerStpr": "StPr/26/2341",
+      "dodanePrzezPupBialystok": true,
+      "urzadZglaszajacy": "Powiatowy Urząd Pracy w Białymstoku",
+      "lokalizacja": "16-070 Żółtki-Kolonia 38A, powiat: białostocki, woj: podlaskie",
+      "stanowisko": "Młodszy introligator (K/M)",
+      "pracodawca": "MANPOWERGROUP SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ",
+      "rodzajUmowy": "Umowa o pracę na czas określony",
+      "numerTelefonu": "696-078-677",
+      "wynagrodzenie": "od 30,00 PLN",
+      "wymiarEtatu": "1 etat",
+      "zmianowosc": "trzy zmiany",
+      "zawod": "introligator",
+      "wyksztalcenie": "brak lub niepełne podstawowe",
+      "dataPublikacji": "21.12.2026",
+      "dataWaznosci": "21.01.2027",
+      "url": "https://oferty.praca.gov.pl/portal/lista-ofert/szczegoly-oferty/9b6545ffd1d42cdaaab2d44a49de3b50"
+    },
     {
       "numerOferty": "1863@StPr/26/2315",
       "numerStpr": "StPr/26/2315",
