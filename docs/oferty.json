@@ -1,9 +1,28 @@
 {
-  "updatedAt": "2026-12-30T04:48:44.833Z",
+  "updatedAt": "2026-12-30T13:37:32.578Z",
   "region": "powiat białostocki",
   "powiatId": "2002",
-  "total": 20,
+  "total": 21,
   "offers": [
+    {
+      "numerOferty": "1863@StPr/26/2359",
+      "numerStpr": "StPr/26/2359",
+      "dodanePrzezPupBialystok": true,
+      "urzadZglaszajacy": "Powiatowy Urząd Pracy w Białymstoku",
+      "lokalizacja": "16-060 Krasne 3/1, powiat: białostocki, woj: podlaskie",
+      "stanowisko": "Wychowawca w rodzinnym domu dziecka (k/m)",
+      "pracodawca": "RODZINNY DOM DZIECKA \"UŚMIECH ANIOŁA\" W KRASNEM",
+      "rodzajUmowy": "Umowa o pracę na czas określony",
+      "numerTelefonu": "Brak danych",
+      "wynagrodzenie": "od 5 350 PLN",
+      "wymiarEtatu": "1 etat",
+      "zmianowosc": "trzy zmiany",
+      "zawod": "wychowawca w placówkach oświatowych, wsparcia dziennego, wychowawczych i opiekuńczych oraz instytucjach pieczy zastępczej",
+      "wyksztalcenie": "pedagogiczne wyższe (w tym licencjat)",
+      "dataPublikacji": "30.12.2026",
+      "dataWaznosci": "30.01.2027",
+      "url": "https://oferty.praca.gov.pl/portal/lista-ofert/szczegoly-oferty/3131074d5b7d38f773cd3b2def9b3e0d"
+    },
     {
       "numerOferty": "1863@StPr/26/2352",
       "numerStpr": "StPr/26/2352",
